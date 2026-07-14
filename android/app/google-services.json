@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "359833516031",
+    "project_id": "lushy-49588",
+    "storage_bucket": "lushy-49588.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:359833516031:android:dbf2ef92d0db39670719ca",
+        "android_client_info": {
+          "package_name": "com.xeplas.lushy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAG0gk0fAWVPX8Dzb9H51fs6VwizsVF1xE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
